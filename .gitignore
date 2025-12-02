@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.sqlite3
+
+# Virtualenv
+venv/
+.env
+.env.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs, output, archives
+results/*.log
+*.zip
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Large binaries you may want separately
+models/*.pkl
+data/*.pcap
